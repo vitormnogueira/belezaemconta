@@ -118,6 +118,16 @@ footer p+p{margin-top:8px}
 @media(max-width:520px){.grade-dicas,.grade-cat{grid-template-columns:minmax(0,1fr)}.btn{width:100%}.topo .btn{width:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.celular{animation:none!important}}
 @media(prefers-reduced-motion:no-preference){.celular{animation:pousa .9s ease-out both}@keyframes pousa{from{opacity:0;transform:translateX(-46%) translateY(24px) rotate(-3deg)}to{opacity:1;transform:translateX(-46%) rotate(-3deg)}}}
+.grade-artigos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.artigo-card{display:block;background:var(--cartao);border:1px solid var(--linha);border-radius:22px;padding:24px;text-decoration:none;color:var(--ink);transition:transform .15s ease,border-color .15s ease}
+.artigo-card:hover{border-color:var(--rosa);transform:translateY(-2px)}
+.artigo-card:focus-visible{outline:3px solid var(--rosa);outline-offset:3px}
+.artigo-card .tag{display:inline-block;font:600 13px Poppins,sans-serif;color:var(--rosa);margin-bottom:10px}
+.artigo-card p{color:var(--suave);font-size:16px;margin-top:10px}
+.artigo-card .ler{display:inline-block;margin-top:14px;font:600 15px Poppins,sans-serif;color:var(--rosa)}
+@media(max-width:900px){.grade-artigos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.grade-artigos{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.artigo-card{transition:none}}
 </style>
 </head>
 <body>
@@ -133,6 +143,7 @@ footer p+p{margin-top:8px}
       <a href="#como-funciona">Como funciona</a>
       <a href="#dicas">Dicas</a>
       <a href="#oferta-boa">Oferta boa</a>
+      <a href="#artigos">Artigos</a>
       <a href="#duvidas">Dúvidas</a>
     </nav>
     <a class="btn peq js-grupo" href="#entrar"><svg><use href="#zap"/></svg>Entrar no grupo</a>
@@ -247,6 +258,19 @@ footer p+p{margin-top:8px}
       <li><svg><use href="#ok"/></svg><div><b>O vendedor é confiável</b><span>Veja a reputação, as avaliações e se é a loja oficial da marca.</span></div></li>
     </ul>
   </div>
+</section>
+
+<section class="band" id="artigos" aria-labelledby="t-artigos">
+<div class="wrap">
+<div class="dicas-intro">
+<h2 id="t-artigos">Artigos</h2>
+<p>Guias curtos e práticos para comprar beleza gastando menos. Um novo a cada mês.</p>
+</div>
+<div class="grade-artigos">
+<!-- ARTIGOS: novos cards entram no início desta lista -->
+<a class="artigo-card" href="artigos/2026-12-presentes-de-beleza-no-natal.html"><span class="tag">Natal · dezembro de 2026</span><h3>Presentes de beleza no Natal: como acertar e gastar menos</h3><p>Kits, comparação de preço, prazo de entrega e regras de troca: o que conferir antes de comprar presentes de beleza no fim de ano.</p><span class="ler">Ler artigo →</span></a>
+</div>
+</div>
 </section>
 
 <section class="band" id="duvidas" aria-labelledby="t-faq">
